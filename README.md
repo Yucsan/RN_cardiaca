@@ -1,5 +1,7 @@
 # ❤️ Predicción de mortalidad cardíaca con una red neuronal
 
+[English version](README.en.md)
+
 Clasificación binaria sobre 299 historiales clínicos (298 tras descartar una fila con nulos). Lo más importante del proyecto es la **auditoría de los datos**.
 
 ## El hallazgo: fuga de información
